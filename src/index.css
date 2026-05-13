@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #081014;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #081014;
+}
+
+button, a, input, textarea, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 1rem 1.1rem;
+  color: white;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.input::placeholder {
+  color: rgba(203, 213, 225, .62);
+}
+
+.input:focus {
+  border-color: rgba(252, 211, 77, .75);
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, .14);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+select.input option {
+  color: #0f172a;
+}
